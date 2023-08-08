@@ -1,1 +1,4 @@
-![](https://github.com/aradhikaIbm/myRepo/blob/main/images/SystemHealth.png)Welcome to the myRepo wiki!
+Welcome to the myRepo wiki!
+
+
+https://github.com/aradhikaIbm/myRepo/blob/main/images/SystemHealth.png
